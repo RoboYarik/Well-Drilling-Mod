@@ -1,5 +1,8 @@
 <p align="center">
   <b>Русский</b> | <a href="README_EN.md">English</a>
+</p>
+
+<p align="center">
   <img width="550" alt="Logo Well" src="https://github.com/user-attachments/assets/063f82ba-a042-4fcc-bc5b-0d8b193df277" />
 </p>
   
