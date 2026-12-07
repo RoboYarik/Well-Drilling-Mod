@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img width="550" alt="Logo Well" src="https://github.com/user-attachments/assets/063f82ba-a042-4fcc-bc5b-0d8b193df277" />
+  <img width="550" alt="Logo Well" src="https://github.com/user-attachments/assets/34459577-4a74-4f9b-9c96-4a5b2c3eed36" />
 </p>
   
 ![Status](https://img.shields.io/badge/status-Work_in_Progress-orange?style=for-the-badge)
@@ -76,7 +76,7 @@ https://github.com/user-attachments/assets/123212b5-1574-4e9f-8340-9f414fc00890
 <details>
 <summary><b>5. Торговля с жителем-брокером</b></summary>
 
-<img width="1920" alt="2026-12-08_00 06 55" src="https://github.com/user-attachments/assets/cdd9442d-1642-4372-b8ed-8b9e667ab402" />
+<img width="1920" height="1009" alt="2026-12-08_00 06 34" src="https://github.com/user-attachments/assets/5076d978-2ad8-4bc5-a7f6-0ace656ac2a9" />
 
 </details>
 
