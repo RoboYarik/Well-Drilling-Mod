@@ -1,4 +1,5 @@
 <p align="center">
+  <b>Русский</b> | <a href="README_EN.md">English</a>
   <img width="550" alt="Logo Well" src="https://github.com/user-attachments/assets/063f82ba-a042-4fcc-bc5b-0d8b193df277" />
 </p>
   
@@ -70,7 +71,7 @@ https://github.com/user-attachments/assets/123212b5-1574-4e9f-8340-9f414fc00890
 </details>
 
 <details>
-<summary><b>5. Торговля с жителем-брокерром</b></summary>
+<summary><b>5. Торговля с жителем-брокером</b></summary>
 
 <img width="1920" alt="2026-12-08_00 06 55" src="https://github.com/user-attachments/assets/cdd9442d-1642-4372-b8ed-8b9e667ab402" />
 
@@ -89,4 +90,4 @@ https://github.com/user-attachments/assets/123212b5-1574-4e9f-8340-9f414fc00890
 ---
 
 ## 🛠️ О разработке
-Это мой первый мод для Minecraft. Я не программист — Java-код пишется ИИ, а моя часть работы — инженерная достоверность бурения, проектирование механик, 3D-модели и тестирование в игре. Буду рад советам и новым идея идеям. [Discussions](../../discussions)
+Это мой первый мод для Minecraft. Я не программист — Java-код пишется ИИ, а моя часть работы — инженерная достоверность бурения, проектирование механик, 3D-модели и тестирование в игре. Буду рад советам и новым идеям. [Discussions](../../discussions)
