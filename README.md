@@ -44,28 +44,28 @@
 <details>
 <summary><b>1. Процесс установки буровой</b></summary>
 
-https://github.com/user-attachments/assets/7559dd09-9d01-469b-b9d9-e2e58d9c9187
+https://github.com/user-attachments/assets/0c26ba8a-32b3-4eed-876e-1b922829b157
 
 </details>
 
 <details>
 <summary><b>2. Работа бурильщика и помбура на устье</b></summary>
 
-https://github.com/user-attachments/assets/bdea86cc-0ec9-422a-82bb-ed50e2983960
+https://github.com/user-attachments/assets/ee66a911-94d4-4e14-9f6b-a4a364496c71
 
 </details>
 
 <details>
 <summary><b>3. Работа циркуляционной системы: вибросита и гидроциклоны</b></summary>
 
-https://github.com/user-attachments/assets/e9fcbbe5-0de7-4bc1-81f3-46e624663032
+https://github.com/user-attachments/assets/55851543-4024-42f4-a665-13453b908648
 
 </details>
 
 <details>
 <summary><b>4. Авария ГНВП, розжиг факела</b></summary>
 
-https://github.com/user-attachments/assets/43d69e64-8824-44b7-97db-db489d8c3f80
+https://github.com/user-attachments/assets/123212b5-1574-4e9f-8340-9f414fc00890
 
 </details>
 
