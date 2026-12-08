@@ -7,7 +7,7 @@
 </p>
 
 ![Status](https://img.shields.io/badge/status-Work_in_Progress-orange?style=for-the-badge)
-![Loader](https://img.shields.io/badge/loader-Minecraft_Forge-blue?style=for-the-badge)
+![Loader](https://img.shields.io/badge/loader-Minecraft_NeoForge-blue?style=for-the-badge)
 ![Release](https://img.shields.io/badge/downloads-Coming_Soon-lightgrey?style=for-the-badge)
 
 **Well Drilling** is a realistic oil & gas well drilling engineering simulator for Minecraft, built with full survival gameplay in mind.
