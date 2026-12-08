@@ -7,7 +7,7 @@
 </p>
   
 ![Status](https://img.shields.io/badge/status-Work_in_Progress-orange?style=for-the-badge)
-![Loader](https://img.shields.io/badge/loader-Minecraft_Forge-blue?style=for-the-badge)
+![Loader](https://img.shields.io/badge/loader-Minecraft_NeoForge-blue?style=for-the-badge)
 ![Release](https://img.shields.io/badge/downloads-Coming_Soon-lightgrey?style=for-the-badge)
 
 **Well Drilling** — реалистичный инженерный симулятор бурения нефтяных и газовых скважин для Minecraft, создаваемый с прицелом на полноценную игру в режиме выживания.
