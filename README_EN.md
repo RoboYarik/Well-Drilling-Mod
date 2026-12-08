@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img width="550" alt="Logo Well" src="https://github.com/user-attachments/assets/063f82ba-a042-4fcc-bc5b-0d8b193df277" />
+  <img width="550" alt="Logo Well" src="https://github.com/user-attachments/assets/b64d3e22-7ddb-4dc3-8588-891a6515b87e"/>
 </p>
 
 ![Status](https://img.shields.io/badge/status-Work_in_Progress-orange?style=for-the-badge)
@@ -75,7 +75,7 @@ https://github.com/user-attachments/assets/123212b5-1574-4e9f-8340-9f414fc00890
 <details>
 <summary><b>5. Trading with the broker villager</b></summary>
 
-<img width="1920" alt="2026-12-08_00 06 55" src="https://github.com/user-attachments/assets/cdd9442d-1642-4372-b8ed-8b9e667ab402" />
+<img width="1920" alt="2026-12-08_00 06 55" src="https://github.com/user-attachments/assets/3f3bcf84-b8fe-412b-af22-4a4cd1793c99"/>
 
 </details>
 
